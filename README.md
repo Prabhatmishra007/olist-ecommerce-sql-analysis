@@ -34,6 +34,7 @@ End-to-end SQL analysis on the [Olist Brazilian E-Commerce dataset](https://www.
 > **Just 17 out of 73 product categories drive 80% of Olist's GMV.**
 > The #1 category — *beleza_saude* (Beauty & Health) — alone contributes **9.26%** of total platform revenue.
 > This signals heavy concentration risk for the business.
+> ![Pareto Analysis](pareto_result.png)
 
 ---
 
